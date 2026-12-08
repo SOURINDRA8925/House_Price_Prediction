@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+.venv/
+.env
+models/best_model.joblib
+pip_err.log
+pip_out.log
+.DS_Store
